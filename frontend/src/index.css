@@ -1,0 +1,68 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  /* Vibrant Primary Indigo */
+  --color-primary-50: #EEF2FF;
+  --color-primary-100: #E0E7FF;
+  --color-primary-200: #C7D2FE;
+  --color-primary-300: #A5B4FC;
+  --color-primary-400: #818CF8;
+  --color-primary-500: #4F46E5;
+  /* Deeper indigo for better contrast on white */
+  --color-primary-600: #4338CA;
+  --color-primary-700: #3730A3;
+  --color-primary-800: #312E81;
+  --color-primary-900: #1E1B4B;
+
+  /* Accent Bright Pink/Purple for secondary actions */
+  --color-accent-400: #F472B6;
+  --color-accent-500: #EC4899;
+
+  /* Fresh, clean light backgrounds */
+  --color-background-light: #F8FAFC;
+  /* Slate-50 */
+  --color-surface-light: #FFFFFF;
+  /* Pure White */
+  --color-surface-hover: #F1F5F9;
+  /* Slate-100 */
+}
+
+body {
+  background-color: var(--color-background-light);
+  color: #0F172A;
+  /* Slate-900 */
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+::selection {
+  background-color: rgba(79, 70, 229, 0.2);
+  /* primary-500/20 */
+  color: var(--color-primary-700);
+}
+
+/* Custom Scrollbar for Light Theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

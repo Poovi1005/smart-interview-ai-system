@@ -1,0 +1,261 @@
+/* Results Dashboard Styles */
+
+.results-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.results-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.results-header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 8px;
+}
+
+.results-header p {
+    font-size: 18px;
+    color: #718096;
+}
+
+.overall-score-card {
+    background: white;
+    border-radius: 16px;
+    padding: 48px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    margin-bottom: 32px;
+}
+
+.score-circle {
+    position: relative;
+    width: 200px;
+    height: 200px;
+}
+
+.score-circle svg {
+    transform: rotate(-90deg);
+}
+
+.score-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.score-value {
+    font-size: 56px;
+    font-weight: 700;
+    color: #1a202c;
+    line-height: 1;
+}
+
+.score-max {
+    font-size: 24px;
+    color: #718096;
+}
+
+.grade-info {
+    text-align: center;
+}
+
+.grade {
+    font-size: 72px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 8px;
+}
+
+.grade-label {
+    font-size: 20px;
+    color: #718096;
+    font-weight: 600;
+}
+
+.score-breakdown {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 32px;
+    display: grid;
+    gap: 24px;
+}
+
+.score-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.score-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.score-value-small {
+    color: #667eea;
+    font-size: 18px;
+}
+
+.score-bar {
+    width: 100%;
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.score-bar-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 0.5s ease;
+}
+
+.charts-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.chart-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.chart-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a202c;
+    margin-bottom: 24px;
+}
+
+.feedback-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.feedback-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.feedback-card.strengths {
+    border-left: 4px solid #10b981;
+}
+
+.feedback-card.strengths h3 {
+    color: #10b981;
+}
+
+.feedback-card.improvements {
+    border-left: 4px solid #f59e0b;
+}
+
+.feedback-card.improvements h3 {
+    color: #f59e0b;
+}
+
+.feedback-card.recommendations {
+    border-left: 4px solid #3b82f6;
+}
+
+.feedback-card.recommendations h3 {
+    color: #3b82f6;
+}
+
+.feedback-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.feedback-card li {
+    padding: 8px 0;
+    padding-left: 24px;
+    position: relative;
+    color: #1a202c;
+    line-height: 1.6;
+}
+
+.feedback-card li::before {
+    content: '•';
+    position: absolute;
+    left: 8px;
+    font-weight: 700;
+    color: inherit;
+}
+
+.detailed-analysis {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 32px;
+}
+
+.detailed-analysis h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a202c;
+    margin-bottom: 16px;
+}
+
+.detailed-analysis p {
+    font-size: 16px;
+    color: #1a202c;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+.results-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .overall-score-card {
+        flex-direction: column;
+        padding: 32px;
+    }
+
+    .charts-section {
+        grid-template-columns: 1fr;
+    }
+
+    .feedback-section {
+        grid-template-columns: 1fr;
+    }
+}
